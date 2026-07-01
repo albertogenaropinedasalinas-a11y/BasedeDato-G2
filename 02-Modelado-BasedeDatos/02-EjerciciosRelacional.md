@@ -6,7 +6,7 @@
 ## Modelo E-R
 ![EJ1]({3D6EE2D2-5B62-4D03-8D9F-0F27BCA2810E}.png)
 ### Modelo Relacional
-![EJ1](image-4.png)
+![Ejemplo1](../img/ER/image-3.png)
 
 ## Ejercicio2
 
@@ -39,7 +39,7 @@ img
 
 ## Ejercicio6
 
-## Modelo E-R
+### Modelo E-R
 ![alt text](image-5.png)
 ### Modelo Relacional
 img

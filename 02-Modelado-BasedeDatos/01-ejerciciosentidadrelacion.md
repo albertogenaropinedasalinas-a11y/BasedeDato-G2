@@ -25,6 +25,7 @@
 
 
  ![EJ1]({3D6EE2D2-5B62-4D03-8D9F-0F27BCA2810E}.png)
+ ![Ejemplo1](../img/ER/image-3.png)
 
 
 
@@ -47,7 +48,9 @@ y cursos
 3. Puede existir un profesor que actualmente no imparta curso
 4. Todo curso deve estar asignado a un profesor
 
- ![EJ2](image.png)
+![Ejemplo1](../img/ER/ejercicio2.jpeg)
+![Ejemplo1](../img/ER/image-6.png)
+
 
 ## Ejercicio 3
 
@@ -74,7 +77,9 @@ Una escuela administra alumnos y materias
     - Calificacion final
     Nota: a la relacion nombrarla **INSCRIE
 
- ![EJ3](image-1.png)
+![Ejemplo1](../img/ER/ejercio3.jpeg)
+![Ejemplo1](../img/ER/image-7.png)
+
 
 
 ## Ejercio 4
@@ -107,6 +112,7 @@ Una empresa dedicda a las venteas al por mayor necesita registrar lo siguiente
 
 
  ![EJ4]({0B864996-7EFC-4C48-A7DA-AA7E19CF8E89}.png)
+ ![Ejemplo](../img/ER/image-4.png)
 ## Ejercicio 5
 1. The company is organized into departments. Each department has a unique name, a 
 unique number, and a particular employee who manages the department.We keep track 
@@ -122,5 +128,8 @@ keep track of the direct supervisor of each employee (who is another employee).
 4. We want to keep track of the dependents of each employee for insurance purposes.We 
 keep each dependent's first name, sex, birth date, and relationship to the employee. 
 ![EJ5]({7AFCFA29-90E8-4B0C-A0B0-8A30B7AEF34D}.png)
+![Ejemplo5](../img/ER/ejecicio5.jpeg)
+![Ejemplo5](../img/ER/ejercicio5.2.jpeg)
 ## Ejercicio 6
-![alt text](image-2.png)
+![Ejemplo6](../img/ER/ejercio6.jpeg)
+![Ejemplo6](../img/ER/ejercicio6.jpeg)
