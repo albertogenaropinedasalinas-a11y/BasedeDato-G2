@@ -1,5 +1,5 @@
 # Ejercicios del modelo entidad relacion E-R
- # Ejercicio 1:1
+ ## Ejercicio 1:1
  Un hospital registra informacion de sus pacientes :
  > De cada paciente se almacena:
  - E numero del paciente que lo identifica 
@@ -22,3 +22,105 @@
  - Identificar las reaciones 
  - Determinar la cardinalidad
  - Determinar la poarticipacion de cada entidad
+
+
+ ![EJ1]({3D6EE2D2-5B62-4D03-8D9F-0F27BCA2810E}.png)
+
+
+
+
+## Ejercicio 2
+ Una Univercidad administra profesores
+y cursos 
+> De cada profesor se almacena 
+- Numero de profesor
+- -Nombre
+- Especialidad
+> DE cada **curso** se almacena
+- Numero de curso
+- Nombre de curso
+- Creditos
+
+> Reglas del negocio 
+1. Un Profesor puede impartir varios cursos
+2. Un curso solamente puede ser impartidopor un profesor
+3. Puede existir un profesor que actualmente no imparta curso
+4. Todo curso deve estar asignado a un profesor
+
+ ![EJ2](image.png)
+
+## Ejercicio 3
+
+Una escuela administra alumnos y materias 
+> De cada alumno  se almacena 
+- Matricula
+- Nombre 
+- Semestre
+
+> De cada **Materia** se almacena
+
+-Clave de lla materia
+- Nombre de la materia
+- Creditos
+
+> Reglas del negocio 
+ 
+ 1. Un  alumno puede inscribirse en varias materias
+ 2. una materia puede tener muchos alumnos inscritos
+ 3. Puede existir una materia sin alumnos
+ 4. Todo alumno deve estar inscrito en lamenos una materia
+ 5. DE cada inscripcion se decea almacenar:
+    - Fecha de inscripcion
+    - Calificacion final
+    Nota: a la relacion nombrarla **INSCRIE
+
+ ![EJ3](image-1.png)
+
+
+## Ejercio 4
+Una empresa dedicda a las venteas al por mayor necesita registrar lo siguiente
+
+> Para los clientes :
+- Numero de cliente
+- Nombre (el cual es persona moral)
+
+> Pedidos 
+- Numero de pedido
+- Fecha de pedido
+
+>Producto
+ 
+ - Numero de producto
+ - Nombre
+ - Precio
+
+ > Reglas del producto
+1. Un cliente puede realizar muchos productos
+2. Un pedido pertenece a un solo cliente
+3. Un pedido contiene vrios productos
+4. Un  producto puede aparecer en muchos pedidos
+5. Un pedido deve contener al menos un producto
+6. Unproducto puede no haver sid vendido 
+7. El detalle de l pedido no existe sin pedido
+8. El detalle de pedido no existe sin productoo
+9. El detalle almacena la cantidad vendida y el precio de venta 
+
+
+ ![EJ4]({0B864996-7EFC-4C48-A7DA-AA7E19CF8E89}.png)
+## Ejercicio 5
+1. The company is organized into departments. Each department has a unique name, a 
+unique number, and a particular employee who manages the department.We keep track 
+of the start date when that employee began managing the department. A department 
+may have several locations. 
+2. A department controls a number of projects, each of which has a unique name, a unique 
+number, and a single location. 
+3. We store each employee's name, Social Security number, address, salary, sex (gender), 
+and birth date. An employee is assigned to one department, but may work on several 
+projects, which are not necessarily controlled by the same department. We keep track of 
+the current number of hours per week that an employee works on each project. We also 
+keep track of the direct supervisor of each employee (who is another employee). 
+4. We want to keep track of the dependents of each employee for insurance purposes.We 
+keep each dependent's first name, sex, birth date, and relationship to the employee. 
+![EJ5]({7AFCFA29-90E8-4B0C-A0B0-8A30B7AEF34D}.png)
+## Ejercicio 6
+![alt text](image-2.png)
