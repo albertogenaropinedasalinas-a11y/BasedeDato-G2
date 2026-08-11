@@ -1,4 +1,3 @@
-
 ```SQL
 CREATE DATABASE comercializacion;
 GO
@@ -156,7 +155,7 @@ CREATE TABLE detalle_pedido (
 GO
 
 
-//* Se ejecuta aquí abajo porque 'representante' ya existe en este punto del script */
+/* Se ejecuta aquí abajo porque 'representante' ya existe en este punto del script */
 ALTER TABLE oficina 
 ADD CONSTRAINT fk_oficina_representante 
 FOREIGN KEY (numero_empl) REFERENCES representante (representante_id);
@@ -167,5 +166,4 @@ ALTER TABLE cliente
 ADD CONSTRAINT fk_cliente_representante 
 FOREIGN KEY (representante_id) REFERENCES representante (representante_id);
 GO
-
 ```
